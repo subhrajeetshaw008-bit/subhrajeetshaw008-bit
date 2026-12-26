@@ -73,7 +73,7 @@ Real projects > tutorials. Figuring things out one bug (and one commit) at a tim
 ### 🤝 Contributions
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#38](https://github.com/Vivek492005/STUDY-BUDDY/pull/38) in [Vivek492005/STUDY-BUDDY](https://github.com/Vivek492005/STUDY-BUDDY)
+1. 💪 Opened PR [#1](https://github.com/Subham936/AI-Interview-Pro/pull/1) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
 2. 🗣 Commented on [#5](https://github.com/Vivek492005/STUDY-BUDDY/issues/5#issuecomment-6311507619) in [Vivek492005/STUDY-BUDDY](https://github.com/Vivek492005/STUDY-BUDDY)
 3. 💪 Opened PR [#38](https://github.com/Vivek492005/STUDY-BUDDY/pull/38) in [Vivek492005/STUDY-BUDDY](https://github.com/Vivek492005/STUDY-BUDDY)
 4. ❌ Closed PR [#2](https://github.com/Skakmamuddin/SIH_project/pull/2) in [Skakmamuddin/SIH_project](https://github.com/Skakmamuddin/SIH_project)
