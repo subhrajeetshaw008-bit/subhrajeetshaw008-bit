@@ -73,11 +73,11 @@ Real projects > tutorials. Figuring things out one bug (and one commit) at a tim
 ### 🤝 Contributions
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/Subham936/AI-Interview-Pro/pull/2) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
-2. 💪 Opened PR [#1](https://github.com/Subham936/AI-Interview-Pro/pull/1) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
-3. 💪 Opened PR [#38](https://github.com/Vivek492005/STUDY-BUDDY/pull/38) in [Vivek492005/STUDY-BUDDY](https://github.com/Vivek492005/STUDY-BUDDY)
-4. ❌ Closed PR [#2](https://github.com/Skakmamuddin/SIH_project/pull/2) in [Skakmamuddin/SIH_project](https://github.com/Skakmamuddin/SIH_project)
-5. 💪 Opened PR [#2](https://github.com/Skakmamuddin/SIH_project/pull/2) in [Skakmamuddin/SIH_project](https://github.com/Skakmamuddin/SIH_project)
+1. ❌ Closed PR [#4](https://github.com/Subham936/AI-Interview-Pro/pull/4) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
+2. 💪 Opened PR [#4](https://github.com/Subham936/AI-Interview-Pro/pull/4) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
+3. 💪 Opened PR [#3](https://github.com/Subham936/AI-Interview-Pro/pull/3) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
+4. 💪 Opened PR [#2](https://github.com/Subham936/AI-Interview-Pro/pull/2) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
+5. 💪 Opened PR [#1](https://github.com/Subham936/AI-Interview-Pro/pull/1) in [Subham936/AI-Interview-Pro](https://github.com/Subham936/AI-Interview-Pro)
 <!--END_SECTION:activity-->
 
 ---
